@@ -44,7 +44,7 @@
                         <tr>
                             <th scope="col">No.</th>
                             <th scope="col">Nama Anggota</th>
-                            <th scope="col">NPM</th>
+                            <th scope="col">NISN</th>
                             <th scope="col">Email</th>
                             <th scope="col">Tombol Aksi</th>
                         </tr>
@@ -54,7 +54,7 @@
                             <tr>
                                 <th scope="row">{{ $key }}</th>
                                 <td>{{ $item->name }}</td>
-                                <td>{{ $item->profile->npm }}</td>
+                                <td>{{ $item->profile->nisn }}</td>
                                 <td>{{ $item->email }}</td>
                                 <td>
 

@@ -37,17 +37,17 @@ class AnggotaController extends Controller
     {
         $request->validate([
             'name' => 'required',
-            'npm' => 'required|unique:profile',
-            'prodi' => 'required',
+            'nisn' => 'required|unique:profile',
+            'jurusan' => 'required',
             'alamat' => 'required',
             'noTelp' => 'required',
             'email' => 'required|unique:users',
             'password' => 'required|min:8',
         ], [
             'name.required' => "Nama tidak boleh kosong",
-            'npm.required' => "Nomor Induk tidak boleh kosong",
-            'npm.unique' => "NPM telah digunakan",
-            'prodi.required' => "Prodi tidak boleh kosong",
+            'nisn.required' => "NISN tidak boleh kosong",
+            'nisn.unique' => "NISN telah digunakan",
+            'jurusan.required' => "Jurusan tidak boleh kosong",
             'alamat.required' => "Alamat tidak boleh kosong",
             'noTelp.required' => "Nomor Telepon tidak boleh kosong",
             'email.required' => "Email tidak boleh kosong",
@@ -64,8 +64,8 @@ class AnggotaController extends Controller
         ]);
 
         Profile::create([
-            'npm' => $request->npm,
-            'prodi' => $request->prodi,
+            'nisn' => $request->nisn,
+            'jurusan' => $request->jurusan,
             'alamat' => $request->alamat,
             'noTelp' => $request->noTelp,
             'users_id' => $user->id
@@ -103,15 +103,15 @@ class AnggotaController extends Controller
     {
         $request->validate([
             'name' => 'required',
-            'npm' => 'required',
-            'prodi' => 'required',
+            'nisn' => 'required',
+            'jurusan' => 'required',
             'alamat' => 'required',
             'noTelp' => 'required',
             'photoProfile' => 'nullable|mimes:jpg,jpeg,png|max:2048'
         ], [
             'name.required' => "Nama tidak boleh kosong",
-            'npm.required' => "Nomor Induk tidak boleh kosong",
-            'prodi.required' => "Prodi tidak boleh kosong",
+            'nisn.required' => "NISN tidak boleh kosong",
+            'jurusan.required' => "Jurusan tidak boleh kosong",
             'alamat.required' => "Alamat tidak boleh kosong",
             'noTelp.required' => "Nomor Telepon tidak boleh kosong",
             'photoProfile.mimes' => "Foto profil harus berupa jpg, jpeg, atau png",
@@ -137,8 +137,8 @@ class AnggotaController extends Controller
 
         // Update data user & profile
         $user->name = $request->name;
-        $profile->npm = $request->npm;
-        $profile->prodi = $request->prodi;
+        $profile->nisn = $request->nisn;
+        $profile->jurusan = $request->jurusan;
         $profile->alamat = $request->alamat;
         $profile->noTelp = $request->noTelp;
 

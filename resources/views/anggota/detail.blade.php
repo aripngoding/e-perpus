@@ -52,22 +52,22 @@
                 </div>
 
                 <div class="form-group mb-3">
-                    <label for="npm" class="text-lg text-primary font-weight-bold">Nomor Induk Mahasiswa</label>
-                    <h4>{{ $profile->npm }}</h4>
+                    <label for="nisn" class="text-lg text-primary font-weight-bold">NISN</label>
+                    <h4>{{ $profile->nisn }}</h4>
                 </div>
 
                 <div class="form-group mb-3">
-                    <label for="prodi" class="text-lg text-primary font-weight-bold">Program Studi</label>
-                    <h4>{{ $profile->prodi }}</h4>
+                    <label for="jurusan" class="text-lg text-primary font-weight-bold">Jurusan</label>
+                    <h4>{{ $profile->jurusan }}</h4>
                 </div>
 
                 <div class="form-group mb-3">
-                    <label for="prodi" class="text-lg text-primary font-weight-bold">Alamat</label>
+                    <label for="alamat" class="text-lg text-primary font-weight-bold">Alamat</label>
                     <h4>{{ $profile->alamat }}</h4>
                 </div>
 
                 <div class="form-group mb-3">
-                    <label for="prodi" class="text-lg text-primary font-weight-bold">Nomor Telephone</label>
+                    <label for="noTelp" class="text-lg text-primary font-weight-bold">Nomor Telephone</label>
                     <h4>{{ $profile->noTelp }}</h4>
                 </div>
 

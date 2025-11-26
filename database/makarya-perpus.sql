@@ -58,8 +58,8 @@ INSERT INTO `users` (`id`, `name`, `email`, `email_verified_at`, `password`, `is
 
 CREATE TABLE `profile` (
   `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT,
-  `npm` varchar(50) NOT NULL,
-  `prodi` varchar(100) NOT NULL,
+  `nisn` varchar(50) NOT NULL,
+  `jurusan` varchar(100) NOT NULL,
   `alamat` text NOT NULL,
   `noTelp` varchar(20) NOT NULL,
   `photoProfile` varchar(255) DEFAULT NULL,
@@ -67,7 +67,7 @@ CREATE TABLE `profile` (
   `created_at` timestamp NULL DEFAULT NULL,
   `updated_at` timestamp NULL DEFAULT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE KEY `npm` (`npm`),
+  UNIQUE KEY `nisn` (`nisn`),
   KEY `users_id` (`users_id`),
   CONSTRAINT `profile_users_id_foreign` FOREIGN KEY (`users_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
@@ -76,7 +76,7 @@ CREATE TABLE `profile` (
 -- Dumping data for table `profile`
 --
 
-INSERT INTO `profile` (`id`, `npm`, `prodi`, `alamat`, `noTelp`, `photoProfile`, `users_id`, `created_at`, `updated_at`) VALUES
+INSERT INTO `profile` (`id`, `nisn`, `jurusan`, `alamat`, `noTelp`, `photoProfile`, `users_id`, `created_at`, `updated_at`) VALUES
 (1, '12345678', 'Admin', 'Admin Address', '08123456789', NULL, 1, '2025-11-24 21:58:23', '2025-11-24 21:58:23');
 
 -- --------------------------------------------------------

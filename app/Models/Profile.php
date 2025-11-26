@@ -12,8 +12,8 @@ class Profile extends Model
 
     protected $table = "profile";
     protected $fillable =[
-    'npm',
-    'prodi',
+    'nisn',
+    'jurusan',
     'alamat',
     'noTelp',
     'photoProfile',

@@ -27,16 +27,16 @@ class ProfileController extends Controller
     public function update(Request $request, $id){
         $request->validate([
             'name'         => 'required',
-            'npm'          => 'required',
-            'prodi'        => 'required',
+            'nisn'          => 'required',
+            'jurusan'        => 'required',
             'alamat'       => 'required',
             'noTelp'       => 'required',
             'photoProfile' => 'nullable|mimes:jpg,jpeg,png|max:2048'
         ],
         [
             'name.required'        => "Nama tidak boleh kosong",
-            'npm.required'         => "Nomor Induk tidak boleh kosong",
-            'prodi.required'       => "Prodi tidak boleh kosong",
+            'nisn.required'         => "NISN tidak boleh kosong",
+            'jurusan.required'       => "Jurusan tidak boleh kosong",
             'alamat.required'      => "Alamat tidak boleh kosong",
             'noTelp.required'      => "Nomor Telepon tidak boleh kosong",
             'photoProfile.mimes'   => "Foto Profile Harus Berupa jpg,jpeg,atau png",
@@ -69,8 +69,8 @@ class ProfileController extends Controller
 
         // 2. Logika Update Data Teks
         $user->name      = $request->name;
-        $profile->npm    = $request->npm;
-        $profile->prodi  = $request->prodi;
+        $profile->nisn    = $request->nisn;
+        $profile->jurusan  = $request->jurusan;
         $profile->alamat = $request->alamat;
         $profile->noTelp = $request->noTelp;
 

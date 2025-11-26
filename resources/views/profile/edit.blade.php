@@ -28,20 +28,20 @@
             @enderror
 
             <div class="form-group mx-4 my-2">
-                <label for="npm" class="text-md text-primary font-weight-bold">Nomor Induk Masiswa</label>
-                <input type="text" name="npm" class="form-control" value="{{ old('npm', $profile->npm) }}">
+                <label for="nisn" class="text-md text-primary font-weight-bold">NISN</label>
+                <input type="text" name="nisn" class="form-control" value="{{ old('nisn', $profile->nisn) }}">
             </div>
 
-            @error('npm')
+            @error('nisn')
                 <div class="alert-danger"> {{ $message }}</div>
             @enderror
 
             <div class="form-group mx-4 my-2">
-                <label for="nama" class="text-md text-primary font-weight-bold">Program Studi</label>
-                <input type="text" name="prodi"class="form-control" value="{{ old('prodi', $profile->prodi) }}">
+                <label for="jurusan" class="text-md text-primary font-weight-bold">Jurusan</label>
+                <input type="text" name="jurusan"class="form-control" value="{{ old('jurusan', $profile->jurusan) }}">
             </div>
 
-            @error('prodi')
+            @error('jurusan')
                 <div class="alert-danger mx-2"> {{ $message }}</div>
             @enderror
 
